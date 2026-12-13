@@ -6,5 +6,9 @@ There are multiple lanes rather than just one; Different variations of balls app
 
 Controls: A for left, D for right.
 
+Assets used: https://www.flaticon.com/free-icons/bowling-pin
+
+https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC
+
 Our team: 
 GrowSquid, Tharun, and Navyam
