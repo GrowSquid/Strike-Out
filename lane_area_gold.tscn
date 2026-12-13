@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ceg6vrtnei371"]
+
+[ext_resource type="Script" uid="uid://ijpd5rdubm6r" path="res://lane_area_gold.gd" id="1_u0r55"]
+[ext_resource type="Texture2D" uid="uid://b4ok2wbn1fy2w" path="res://gold bowling.png" id="2_u0r55"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rj2uq"]
+radius = 45.044422
+
+[node name="LaneArea" type="Area2D" unique_id=87533812 groups=["goldball"]]
+position = Vector2(220, 14)
+script = ExtResource("1_u0r55")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1395512099 groups=["goldball"]]
+position = Vector2(589.5, 689.49994)
+scale = Vector2(1.421875, 1.4531244)
+texture = ExtResource("2_u0r55")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1617922268]
+position = Vector2(590, 689)
+shape = SubResource("CircleShape2D_rj2uq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://vqiuutrhwcoi"]
+
+[ext_resource type="Script" uid="uid://x3s6r1ju47xb" path="res://player.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://cu7jg6v6cd2b2" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://cmgxo65s5sfv7" path="res://pin.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://blspfsvfwa3e8" path="res://Screenshot 2026-10-23 221017.png" id="2_lquwl"]
+[ext_resource type="Script" uid="uid://b5be36dppugdy" path="res://score.gd" id="5_7mycd"]
+[ext_resource type="Script" uid="uid://cjlkrsf5b5ip1" path="res://level_number.gd" id="6_7mycd"]
+
+[sub_resource type="Gradient" id="Gradient_7mycd"]
+offsets = PackedFloat32Array(0.15625, 1)
+colors = PackedColorArray(1, 0, 0, 0.654902, 0, 0, 1, 0.52156866)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5vw27"]
+gradient = SubResource("Gradient_7mycd")
+fill_from = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_272bh"]
+texture = SubResource("GradientTexture2D_5vw27")
+
+[node name="Node" type="Node" unique_id=1352663065]
+script = ExtResource("1_h2yge")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=135206964]
+position = Vector2(577, 327.50003)
+scale = Vector2(0.4523997, 0.35626402)
+texture = ExtResource("2_lquwl")
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=2019461647]
+position = Vector2(-120, 81)
+script = ExtResource("1_0xm2m")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=794911971]
+position = Vector2(243.5, 58.999996)
+scale = Vector2(0.3925781, 0.37500003)
+texture = ExtResource("1_ig7tw")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player" unique_id=1499496385]
+polygon = PackedVector2Array(243, -35, 260, -24, 260, 7, 258, 30, 277, 64, 280, 97, 267, 148, 224, 153, 205, 84, 225, 34, 230, 25, 226, -5, 226, -23, 232, -33)
+
+[node name="Timer" type="Timer" parent="." unique_id=1259043694]
+autostart = true
+
+[node name="Score" type="Label" parent="." unique_id=1702779080]
+offset_left = 24.0
+offset_top = 23.0
+offset_right = 150.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Score: 0"
+script = ExtResource("5_7mycd")
+
+[node name="place1" type="Marker2D" parent="." unique_id=256285426]
+position = Vector2(345, 580)
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1309649392]
+position = Vector2(111, 580)
+
+[node name="LevelNumber" type="Label" parent="." unique_id=838541173]
+offset_left = 434.0
+offset_top = 330.0
+offset_right = 706.0
+offset_bottom = 504.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxTexture_272bh")
+text = "Level 1 Complete!
+Second Pin unlocked!
+Double Points!"
+horizontal_alignment = 1
+script = ExtResource("6_7mycd")
+
+[node name="LevelButton" type="Button" parent="." unique_id=1451008500]
+offset_left = 510.0
+offset_top = 418.0
+offset_right = 638.0
+offset_bottom = 481.0
+text = "CONTINUE"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="LevelButton" to="." method="_on_level_button_pressed"]

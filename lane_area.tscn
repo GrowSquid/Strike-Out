@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://5jicfw31btf1"]
+
+[ext_resource type="Script" uid="uid://v85qc5mdfkrj" path="res://lane_area.gd" id="1_vtnye"]
+[ext_resource type="Texture2D" uid="uid://duleg7a1kfqku" path="res://bowling.png" id="2_u1vxe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rj2uq"]
+radius = 45.044422
+
+[node name="LaneArea" type="Area2D" unique_id=87533812 groups=["normalball"]]
+position = Vector2(103, 16)
+script = ExtResource("1_vtnye")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1395512099]
+position = Vector2(589.5, 689.49994)
+scale = Vector2(1.421875, 1.4531244)
+texture = ExtResource("2_u1vxe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1617922268]
+position = Vector2(590, 689)
+shape = SubResource("CircleShape2D_rj2uq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
