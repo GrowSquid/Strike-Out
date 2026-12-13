@@ -1,2 +1,10 @@
 # Strike-Out
-test
+Strike Out!!! is a game made for the MFG gamblers game jam, in which you control a bowling pin across 5 lanes and try to hit as many bowling balls as possible. Gather more pins as your score increases, and don't forget to get the golden bowling balls for double points. To keep it just a little harder, there is a limited number of balls that can appear; Make sure to hit them all!
+ 
+What makes our game fit the theme?
+There are multiple lanes rather than just one; Different variations of balls appear with their own scoring, and the pins get new versions each level; The player controls the pin rather than throwing the ball, providing a unique perspective.
+
+Controls: A for left, D for right.
+
+Our team: 
+GrowSquid, Tharun, and Navyam
