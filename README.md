@@ -8,7 +8,7 @@ Controls: A for left, D for right.
 
 Assets used: https://www.flaticon.com/free-icons/bowling-pin
 
-https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC
+Basic godot guide used: https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC
 
 Our team: 
 GrowSquid, Tharun, and Navyam
