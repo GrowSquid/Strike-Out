@@ -6,7 +6,7 @@ There are multiple lanes rather than just one; Different variations of balls app
 
 Controls: A for left, D for right.
 
-ABSOLUTELY NO AI USED
+ABSOLUTELY NO AI USED  
 check gdscript files for all handwritten code
 
 Assets used: https://www.flaticon.com/free-icons/bowling-pin
