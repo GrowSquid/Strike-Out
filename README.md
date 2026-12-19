@@ -9,10 +9,11 @@ Controls: A for left, D for right.
 ABSOLUTELY NO AI USED  
 Check gdscript files for all handwritten code
 
-Assets used: https://www.flaticon.com/free-icons/bowling-pin
+Assets used: https://www.flaticon.com/free-icons/bowling-pin  
+Our team has also made some original sprites, using these as references.​  
 
 Basic godot guide used: https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC  
-From this guide, only the spawning code was used, all other code and assets are entirely original. 
+From this guide, only the spawning code was used, all other code and assets are entirely original.  
 
 Our team: 
 GrowSquid, Tharun, and Navyam
