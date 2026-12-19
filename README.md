@@ -11,7 +11,8 @@ check gdscript files for all handwritten code
 
 Assets used: https://www.flaticon.com/free-icons/bowling-pin
 
-Basic godot guide used: https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC
+Basic godot guide used: https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC  
+From this guide, only the spawning code was used, all other code and assets are entirely original. 
 
 Our team: 
 GrowSquid, Tharun, and Navyam
