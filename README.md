@@ -6,6 +6,9 @@ There are multiple lanes rather than just one; Different variations of balls app
 
 Controls: A for left, D for right.
 
+ABSOLUTELY NO AI USED
+check gdscript files for all handwritten code
+
 Assets used: https://www.flaticon.com/free-icons/bowling-pin
 
 Basic godot guide used: https://www.figma.com/deck/h6FD0HIsV2mJZwET5aQOeC
